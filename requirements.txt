@@ -1,0 +1,8 @@
+selenium
+pyautogui
+pandas
+openpyxl
+auto-py-to-exe
+pyarrow
+fastparquet
+undetected-chromedriver
